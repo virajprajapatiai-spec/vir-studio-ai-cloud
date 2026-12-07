@@ -3,12 +3,22 @@
   "name": "vir-studio-ai-cloud",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-07",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vir-studio-ai-cloud-db",
+      "database_id": "d93e6f2e-52df-4e0e-bc06-94d42dfbbd00",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
